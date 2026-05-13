@@ -69,7 +69,7 @@ animations = [{
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4flbx"]
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1325406201]
+[node name="Player" type="CharacterBody2D" unique_id=1325406201]
 script = ExtResource("1_onrkg")
 projectile_scene = ExtResource("2_i3pqv")
 
