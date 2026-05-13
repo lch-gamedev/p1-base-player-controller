@@ -7,7 +7,7 @@
 size = Vector2(128, 128)
 
 [node name="Projectile" type="Area2D" unique_id=972928455]
-scale = Vector2(0.5, 0.5)
+scale = Vector2(0.2, 0.2)
 script = ExtResource("1_e7peq")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2037652526]
