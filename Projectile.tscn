@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c8116w3ew5yue"]
+
+[ext_resource type="Script" uid="uid://11i6pncfgl0y" path="res://projectile.gd" id="1_e7peq"]
+[ext_resource type="Texture2D" uid="uid://cu52jlgphc7x7" path="res://icon.svg" id="2_1cf02"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3rnyv"]
+size = Vector2(128, 128)
+
+[node name="Projectile" type="Area2D" unique_id=972928455]
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_e7peq")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2037652526]
+unique_name_in_owner = true
+texture = ExtResource("2_1cf02")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1729593003]
+shape = SubResource("RectangleShape2D_3rnyv")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=327762699]
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

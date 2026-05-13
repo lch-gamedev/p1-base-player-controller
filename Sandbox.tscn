@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ba461bkoan8n8"]
+
+[ext_resource type="Texture2D" uid="uid://cu52jlgphc7x7" path="res://icon.svg" id="1_gaqdb"]
+[ext_resource type="PackedScene" uid="uid://7opk3fnr0c57" path="res://player.tscn" id="2_jgjqi"]
+
+[node name="Sandbox" type="Node2D" unique_id=409858626]
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=1682848235]
+modulate = Color(0.73333335, 0.6431373, 0.90588236, 0.17254902)
+position = Vector2(579.5, 321.5)
+scale = Vector2(9.0546875, 4.914063)
+texture = ExtResource("1_gaqdb")
+
+[node name="CharacterBody2D" parent="." unique_id=1325406201 instance=ExtResource("2_jgjqi")]
+visibility_layer = 2
+position = Vector2(577, 331)
